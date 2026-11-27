@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp",
   "title": "Prime Rate, SOFR and Fed Funds Rate Today MCP",
   "description": "Prime rate, SOFR and fed funds rate today: target range, SOFR averages, Fed rate cuts, loan rates.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/prime-rate-sofr-fed-funds-rate-today-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
